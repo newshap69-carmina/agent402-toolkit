@@ -17,7 +17,7 @@
     "earlybuys": "tsx packages/check-engine/scripts/earlybuys.ts"
   },
   "devDependencies": {
-    "@langchain/core": "1.5.2",
+    "@langchain/core": "1.5.6",
     "@solana/spl-token": "^0.4.15",
     "@solana/web3.js": "^1.99.0",
     "tweetnacl": "^1.0.3",
