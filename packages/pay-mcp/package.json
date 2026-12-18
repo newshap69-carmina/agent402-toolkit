@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@agent402-dev/bond-client": "0.4.2",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@solana/kit": "8.6.0",
     "@x402/core": "2.31.0",
     "@x402/evm": "2.31.0",
