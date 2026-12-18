@@ -16,7 +16,7 @@
   "dependencies": {
     "@agent402-dev/bond-client": "0.4.2",
     "@agent402-dev/pay-server": "0.15.9",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@solana/web3.js": "^1.98.0",
     "zod": "^4.6.7",
     "tweetnacl": "^1.0.3"
